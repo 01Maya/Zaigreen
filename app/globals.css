@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Colour variables + fluid gutter */
+:root {
+  --g: #003d36;
+  --t: #003b43;
+  --m: #b5f5d5;
+  --s: #e8f1e9;
+  --o: #fafaf7;
+  --p: max(clamp(18px, 3.7vw, 56px), calc((100vw - 1360px) / 2));
+}
+
+/* Base type */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--o);
+    color: var(--g);
+    font: 400 16px/1.65 var(--font-manrope), sans-serif;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-dm), sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1.05;
+  }
+  h1 {
+    font-size: clamp(40px, 5.4vw, 64px);
+  }
+  h2 {
+    font-size: clamp(30px, 3.3vw, 48px);
+  }
+  @media (max-width: 360px) {
+    h2 {
+      font-size: 28px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--g);
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
+  footer :focus-visible,
+  [data-dark] :focus-visible {
+    outline-color: var(--m);
+  }
+}
