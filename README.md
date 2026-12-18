@@ -4,6 +4,8 @@
 Zaigreen is a modern gardening and landscaping website designed to inspire greener spaces and beautiful outdoor environments.  
 It showcases gardening services, creative landscape projects, and the people behind every flourishing garden.
 
+---
+
 ## Description
 Zaigreen brings nature and modern web design together through a clean, visually engaging interface.  
 The website highlights professional gardening services, completed projects, team expertise, and customer experiences.  
