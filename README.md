@@ -19,3 +19,4 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - Clean UI with nature-inspired aesthetics
 - Smooth animations and interactive transitions
 - Gardening and landscaping service showcase
+- Featured projects and team profiles
