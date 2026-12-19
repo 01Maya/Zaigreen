@@ -14,3 +14,7 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 ---
 
 ## Features
+
+- Modern and responsive website design
+- Clean UI with nature-inspired aesthetics
+- Smooth animations and interactive transitions
