@@ -12,3 +12,5 @@ The website highlights professional gardening services, completed projects, team
 With smooth animations, responsive layouts, and nature-inspired visuals, it creates an inviting digital experience.
 
 ---
+
+## Features
