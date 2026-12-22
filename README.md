@@ -21,6 +21,8 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - Gardening and landscaping service showcase
 - Featured projects and team profiles
 - Customer testimonials
-
+- Gardening blog and insights
+- Mobile-friendly navigation
+- Contact and newsletter sections
 
 ---
