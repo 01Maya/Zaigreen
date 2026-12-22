@@ -26,3 +26,5 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - Contact and newsletter sections
 
 ---
+
+## Sections
