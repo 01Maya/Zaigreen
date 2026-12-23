@@ -30,5 +30,7 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 ## Sections
 
 - **Navbar:** Simple navigation with links to major website sections and a Get a Quote button.
+- **Hero:** Eye-catching introduction featuring gardening visuals and the main brand message.
+
 
 ---
