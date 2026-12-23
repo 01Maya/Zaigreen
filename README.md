@@ -32,5 +32,9 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **Navbar:** Simple navigation with links to major website sections and a Get a Quote button.
 - **Hero:** Eye-catching introduction featuring gardening visuals and the main brand message.
 - **About Us:** Introduces Zaigreen's gardening philosophy, mission, and experience.
+- **Services:** Showcases landscape design, garden maintenance, seasonal services, and hardscape design.
+- **Why Choose Us:** Highlights the brand's expertise, achievements, and commitment to gardening.
+
+
 
 ---
