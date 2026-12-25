@@ -35,6 +35,7 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **Services:** Showcases landscape design, garden maintenance, seasonal services, and hardscape design.
 - **Why Choose Us:** Highlights the brand's expertise, achievements, and commitment to gardening.
 - **Recent Projects:** Displays featured landscaping projects with descriptions and details.
+- **Our Team:** Introduces the gardening professionals behind the brand.
 
 
 ---
