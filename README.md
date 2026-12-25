@@ -34,7 +34,7 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **About Us:** Introduces Zaigreen's gardening philosophy, mission, and experience.
 - **Services:** Showcases landscape design, garden maintenance, seasonal services, and hardscape design.
 - **Why Choose Us:** Highlights the brand's expertise, achievements, and commitment to gardening.
-
+- **Recent Projects:** Displays featured landscaping projects with descriptions and details.
 
 
 ---
