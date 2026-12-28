@@ -38,5 +38,4 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **Our Team:** Introduces the gardening professionals behind the brand.
 - **Testimonials:** Showcases customer feedback and experiences.
 - **Blog & Insights:** Features gardening articles, tips, and helpful resources.
-
----
+- **Newsletter:** Provides a subscription area for seasonal gardening updates.
