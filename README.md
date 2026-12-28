@@ -39,3 +39,6 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **Testimonials:** Showcases customer feedback and experiences.
 - **Blog & Insights:** Features gardening articles, tips, and helpful resources.
 - **Newsletter:** Provides a subscription area for seasonal gardening updates.
+- **Footer:** Includes navigation links, contact information, social links, and legal pages.
+
+---
