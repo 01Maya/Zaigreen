@@ -36,6 +36,5 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **Why Choose Us:** Highlights the brand's expertise, achievements, and commitment to gardening.
 - **Recent Projects:** Displays featured landscaping projects with descriptions and details.
 - **Our Team:** Introduces the gardening professionals behind the brand.
-
-
+- **Testimonials:** Showcases customer feedback and experiences.
 ---
