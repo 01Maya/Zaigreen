@@ -48,3 +48,4 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **Next.js** – React framework for building the website.
 - **Tailwind CSS** – Utility-first styling for responsive layouts.
 - **Framer Motion** – Smooth animations and interactive transitions.
+- **shadcn/ui** – Reusable and customizable UI components.
