@@ -42,3 +42,7 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **Footer:** Includes navigation links, contact information, social links, and legal pages.
 
 ---
+
+## Tech Stack
+
+- **Next.js** – React framework for building the website.
