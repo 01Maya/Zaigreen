@@ -46,3 +46,4 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 ## Tech Stack
 
 - **Next.js** – React framework for building the website.
+- **Tailwind CSS** – Utility-first styling for responsive layouts.
