@@ -51,3 +51,5 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **shadcn/ui** – Reusable and customizable UI components.
 
 ---
+
+## Preview
