@@ -49,3 +49,5 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 - **Tailwind CSS** – Utility-first styling for responsive layouts.
 - **Framer Motion** – Smooth animations and interactive transitions.
 - **shadcn/ui** – Reusable and customizable UI components.
+
+---
