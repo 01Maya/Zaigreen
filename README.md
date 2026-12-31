@@ -63,3 +63,6 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 <img width="1763" height="10075" alt="zaigreen" src="https://github.com/user-attachments/assets/c6803ada-e145-4920-91ce-5d8732df1311" />
 
 ---
+
+## Installation & Setup
+
