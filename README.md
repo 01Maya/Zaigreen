@@ -71,3 +71,8 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 ```bash
 git clone YOUR_REPOSITORY_URL
 ```
+
+**2. Navigate to the project directory**
+
+
+
