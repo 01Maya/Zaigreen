@@ -80,4 +80,6 @@ cd zaigreen
 
 **3. Install dependencies**
 
-
+```bash
+npm install
+```
