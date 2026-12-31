@@ -78,3 +78,6 @@ git clone YOUR_REPOSITORY_URL
 cd zaigreen
 ```
 
+**3. Install dependencies**
+
+
