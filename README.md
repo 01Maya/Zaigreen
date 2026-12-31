@@ -66,3 +66,8 @@ With smooth animations, responsive layouts, and nature-inspired visuals, it crea
 
 ## Installation & Setup
 
+**1. Clone the repository**
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
