@@ -107,3 +107,5 @@ npm run build
 ## Deployment
 
 The project is deployed using **Vercel**. Connect your GitHub repository to Vercel to deploy the website.
+
+## License
