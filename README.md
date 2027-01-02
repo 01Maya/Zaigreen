@@ -111,3 +111,5 @@ The project is deployed using **Vercel**. Connect your GitHub repository to Verc
 ---
 
 ## License
+
+This project is created for design and development purposes.
